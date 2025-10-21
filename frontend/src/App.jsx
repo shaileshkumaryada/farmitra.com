@@ -3,7 +3,7 @@ import { Routes, Route } from "react-router-dom";
 
 // import Navbar from "./components/Navbar";
 
-import Footer from "./components/pages/footer";
+import Footer from "./components/pages/Footer";
 
 import AboutUs from "./components/pages/AboutUs";
 import Features from "./components/pages/Features";
