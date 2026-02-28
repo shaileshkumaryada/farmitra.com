@@ -1,6 +1,7 @@
 import React from "react";
 // import video from "../../assets/Video.mp4"; // 👈 adjust if your file path is different
-const video = "/Video.mp4"
+import video from "../../assets/video.mp4"
+// const video = "/Video.mp4"
 
 const HeroSection = () => {
   return (
